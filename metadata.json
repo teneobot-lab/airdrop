@@ -1,0 +1,6 @@
+{
+  "name": "Link & Wallet Dashboard",
+  "description": "A beautifully animated dashboard to manage profiles with wallets and links, built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
